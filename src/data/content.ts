@@ -77,30 +77,6 @@ const experiencePt: Experience[] = [
 
 const projects: Project[] = [
   {
-    name: "crew-tasks",
-    description:
-      "Backend for collaborative to-do lists shared by small groups. Modular monolith with passwordless email sign-in, invite links, and optimistic concurrency.",
-    tags: [".NET 10", "Vertical Slice", "EF Core", "Azure Container Apps"],
-    demoHref: "https://crew-tasks.grabreu.dev",
-    sourceHref: "https://github.com/grabreu/crew-tasks",
-  },
-  {
-    name: "product-catalog",
-    description:
-      "Backend-only reference API for a product catalog. Vertical Slice + CQRS on .NET 10, Aspire for local orchestration, Bicep for the infrastructure.",
-    tags: [".NET 10", "CQRS", "Aspire", "Bicep"],
-    demoHref: "https://product-catalog.grabreu.dev",
-    sourceHref: "https://github.com/grabreu/product-catalog",
-  },
-  {
-    name: "slug-pages",
-    description:
-      "Anonymous, no-login scratchpad. Visit any URL and start typing. Autosaves as you type, with optional Markdown support.",
-    tags: ["TanStack Start", "Cloudflare Workers", "D1", "Markdown"],
-    demoHref: "https://slug-pages.grabreu.dev",
-    sourceHref: "https://github.com/grabreu/slug-pages",
-  },
-  {
     name: "aduana",
     description:
       "A lightweight, type-safe fetch client for JavaScript/TypeScript, with axios-style interceptors and RFC 7807 error parsing.",
@@ -128,6 +104,22 @@ const projects: Project[] = [
     sourceHref: "https://github.com/grabreu/ramus",
   },
   {
+    name: "slug-pages",
+    description:
+      "Anonymous, no-login scratchpad. Visit any URL and start typing. Autosaves as you type, with optional Markdown support.",
+    tags: ["TanStack Start", "Cloudflare Workers", "D1", "Markdown"],
+    demoHref: "https://slug-pages.grabreu.dev",
+    sourceHref: "https://github.com/grabreu/slug-pages",
+  },
+  {
+    name: "grabreu.dev",
+    description:
+      "This site. Personal portfolio with EN/PT i18n, built with Astro and Tailwind CSS, deployed on Cloudflare Workers via GitHub Actions.",
+    tags: ["Astro", "Tailwind CSS", "Cloudflare Workers", "i18n"],
+    demoHref: "https://grabreu.dev",
+    sourceHref: "https://github.com/grabreu/grabreu.dev",
+  },
+  {
     name: "cram-kit",
     description:
       "A Claude Code skill that turns study text, topics, or images into summaries, flashcards, interactive quizzes, and printable practice activities.",
@@ -141,41 +133,9 @@ const projects: Project[] = [
     tags: ["Python", "Spotify API", "CLI"],
     sourceHref: "https://github.com/grabreu/spotify-cli",
   },
-  {
-    name: "grabreu.dev",
-    description:
-      "This site. Personal portfolio with EN/PT i18n, built with Astro and Tailwind CSS, deployed on Cloudflare Workers via GitHub Actions.",
-    tags: ["Astro", "Tailwind CSS", "Cloudflare Workers", "i18n"],
-    demoHref: "https://grabreu.dev",
-    sourceHref: "https://github.com/grabreu/grabreu.dev",
-  },
 ];
 
 const projectsPt: Project[] = [
-  {
-    name: "crew-tasks",
-    description:
-      "Backend para listas de tarefas colaborativas compartilhadas por pequenos grupos. Monolito modular com login por email sem senha, links de convite e concorrência otimista.",
-    tags: [".NET 10", "Vertical Slice", "EF Core", "Azure Container Apps"],
-    demoHref: "https://crew-tasks.grabreu.dev",
-    sourceHref: "https://github.com/grabreu/crew-tasks",
-  },
-  {
-    name: "product-catalog",
-    description:
-      "API de referência, somente backend, para um catálogo de produtos. Vertical Slice + CQRS no .NET 10, Aspire para orquestração local e Bicep para a infraestrutura.",
-    tags: [".NET 10", "CQRS", "Aspire", "Bicep"],
-    demoHref: "https://product-catalog.grabreu.dev",
-    sourceHref: "https://github.com/grabreu/product-catalog",
-  },
-  {
-    name: "slug-pages",
-    description:
-      "Bloco de notas anônimo, sem login. Acesse qualquer URL e comece a digitar. Salva automaticamente enquanto você digita, com suporte opcional a Markdown.",
-    tags: ["TanStack Start", "Cloudflare Workers", "D1", "Markdown"],
-    demoHref: "https://slug-pages.grabreu.dev",
-    sourceHref: "https://github.com/grabreu/slug-pages",
-  },
   {
     name: "aduana",
     description:
@@ -204,6 +164,22 @@ const projectsPt: Project[] = [
     sourceHref: "https://github.com/grabreu/ramus",
   },
   {
+    name: "slug-pages",
+    description:
+      "Bloco de notas anônimo, sem login. Acesse qualquer URL e comece a digitar. Salva automaticamente enquanto você digita, com suporte opcional a Markdown.",
+    tags: ["TanStack Start", "Cloudflare Workers", "D1", "Markdown"],
+    demoHref: "https://slug-pages.grabreu.dev",
+    sourceHref: "https://github.com/grabreu/slug-pages",
+  },
+  {
+    name: "grabreu.dev",
+    description:
+      "Este site. Portfólio pessoal com i18n EN/PT, construído com Astro e Tailwind CSS, hospedado no Cloudflare Workers via GitHub Actions.",
+    tags: ["Astro", "Tailwind CSS", "Cloudflare Workers", "i18n"],
+    demoHref: "https://grabreu.dev",
+    sourceHref: "https://github.com/grabreu/grabreu.dev",
+  },
+  {
     name: "cram-kit",
     description:
       "Uma skill do Claude Code que transforma texto, tópicos ou imagens de estudo em resumos, flashcards, questionários interativos e atividades práticas imprimíveis.",
@@ -216,14 +192,6 @@ const projectsPt: Project[] = [
       "CLI interativa que exporta uma playlist do Spotify que você possui ou colabora, ou suas Liked Songs, em CSV ou JSON.",
     tags: ["Python", "Spotify API", "CLI"],
     sourceHref: "https://github.com/grabreu/spotify-cli",
-  },
-  {
-    name: "grabreu.dev",
-    description:
-      "Este site. Portfólio pessoal com i18n EN/PT, construído com Astro e Tailwind CSS, hospedado no Cloudflare Workers via GitHub Actions.",
-    tags: ["Astro", "Tailwind CSS", "Cloudflare Workers", "i18n"],
-    demoHref: "https://grabreu.dev",
-    sourceHref: "https://github.com/grabreu/grabreu.dev",
   },
 ];
 
