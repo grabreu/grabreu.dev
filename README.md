@@ -1,31 +1,48 @@
 # grabreu.dev
 
-[![CI](https://github.com/grabreu/grabreu.dev/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/grabreu/grabreu.dev/actions/workflows/ci.yml)
-[![CD](https://github.com/grabreu/grabreu.dev/actions/workflows/cd.yml/badge.svg?branch=main)](https://github.com/grabreu/grabreu.dev/actions/workflows/cd.yml)
-[![License](https://img.shields.io/github/license/grabreu/grabreu.dev?style=flat-square)](LICENSE)
+[![site](https://github.com/grabreu/grabreu.dev/actions/workflows/site.yml/badge.svg?branch=main)](https://github.com/grabreu/grabreu.dev/actions/workflows/site.yml)
+[![License](https://img.shields.io/github/license/grabreu/grabreu.dev)](LICENSE)
 
 My personal site: links out to what I've built and how to reach me.
 
-**[Try it live →](https://grabreu.dev)**
+Site: <https://grabreu.dev>
 
-## Tech stack
+## Architecture
 
-Astro · Tailwind CSS · Cloudflare Workers · pnpm · Biome
+```mermaid
+flowchart LR
+  visitor((Visitor)) --> site[Site<br/>Astro<br/>Cloudflare Workers]
+  ci[GitHub Actions] -->|wrangler deploy| site
+```
 
-## Development
+| Component | Stack                              | Path                               |
+| --------- | ---------------------------------- | ---------------------------------- |
+| Site      | Astro, Tailwind CSS                | [`src`](src)                       |
+| Worker    | Cloudflare Workers (static assets) | [`wrangler.jsonc`](wrangler.jsonc) |
 
-Requires [pnpm](https://pnpm.io).
+Decisions are recorded in [`docs/adr`](docs/adr).
+
+## Run
+
+Requires Node.js 22.12+ and [pnpm](https://pnpm.io).
 
 ```bash
 pnpm install
 pnpm dev
 ```
 
-Other scripts: `pnpm check` (lint/format), `pnpm build`, `pnpm preview`, `pnpm deploy`.
+Local site: <http://localhost:4321>.
 
-## Deployment
+## Checks
 
-Auto-deployed to Cloudflare Workers (static assets) on every merge to `main` via GitHub Actions, authenticated with a Cloudflare API token scoped to the account and stored as a repo secret. No bindings or databases involved, just `astro build` followed by `wrangler deploy`.
+```bash
+pnpm check
+pnpm build
+```
+
+## Deploy
+
+A merge to `main` builds the site and deploys it to Cloudflare Workers, authenticated by the `CLOUDFLARE_API_TOKEN` secret.
 
 ## License
 
