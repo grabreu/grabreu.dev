@@ -15,11 +15,34 @@ flowchart LR
   ci[GitHub Actions] -->|wrangler deploy| site
 ```
 
-| Component | Stack               | Path                     |
-| --------- | ------------------- | ------------------------ |
-| Site      | Astro, Tailwind CSS | [`apps/site`](apps/site) |
+| Component | Stack                              | Path                               |
+| --------- | ---------------------------------- | ---------------------------------- |
+| Site      | Astro, Tailwind CSS                | [`src`](src)                       |
+| Worker    | Cloudflare Workers (static assets) | [`wrangler.jsonc`](wrangler.jsonc) |
 
 Decisions are recorded in [`docs/adr`](docs/adr).
+
+## Run
+
+Requires Node.js 22.12+ and [pnpm](https://pnpm.io).
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Local site: <http://localhost:4321>.
+
+## Checks
+
+```bash
+pnpm check
+pnpm build
+```
+
+## Deploy
+
+A merge to `main` builds the site and deploys it to Cloudflare Workers, authenticated by the `CLOUDFLARE_API_TOKEN` secret.
 
 ## License
 

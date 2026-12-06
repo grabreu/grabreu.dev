@@ -13,11 +13,11 @@ updates:
           - "patch"
 
   - package-ecosystem: "npm"
-    directory: "/apps/site"
+    directory: "/"
     schedule:
       interval: "weekly"
     commit-message:
-      prefix: "chore(site)"
+      prefix: "chore(deps)"
     groups:
       npm:
         update-types:
