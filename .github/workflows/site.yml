@@ -45,8 +45,8 @@ jobs:
       - name: Build
         run: pnpm build
 
-  deploy-prod:
-    name: Deploy prod
+  deploy-prd:
+    name: Deploy prd
     if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
