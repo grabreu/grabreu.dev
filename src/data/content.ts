@@ -104,6 +104,14 @@ const projects: Project[] = [
     sourceHref: "https://github.com/grabreu/ramus",
   },
   {
+    name: "gamedex",
+    description:
+      "Game catalog API with semantic search: find games by meaning, not only by title. Azure OpenAI embeddings and Cosmos DB vector search, running on Azure Container Apps.",
+    tags: [".NET", "Azure Cosmos DB", "Azure OpenAI", "Vector Search"],
+    demoHref: "https://api.gamedex.grabreu.dev",
+    sourceHref: "https://github.com/grabreu/gamedex",
+  },
+  {
     name: "slug-pages",
     description:
       "Anonymous, no-login scratchpad. Visit any URL and start typing. Autosaves as you type, with optional Markdown support.",
@@ -162,6 +170,14 @@ const projectsPt: Project[] = [
     packageHref: "https://pypi.org/project/ramus/",
     packageLabel: "PyPI",
     sourceHref: "https://github.com/grabreu/ramus",
+  },
+  {
+    name: "gamedex",
+    description:
+      "API de catálogo de jogos com busca semântica: encontra jogos pelo significado, não só pelo título. Embeddings do Azure OpenAI e busca vetorial no Cosmos DB, rodando no Azure Container Apps.",
+    tags: [".NET", "Azure Cosmos DB", "Azure OpenAI", "Vector Search"],
+    demoHref: "https://api.gamedex.grabreu.dev",
+    sourceHref: "https://github.com/grabreu/gamedex",
   },
   {
     name: "slug-pages",
