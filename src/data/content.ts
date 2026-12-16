@@ -112,6 +112,20 @@ const projects: Project[] = [
     sourceHref: "https://github.com/grabreu/gamedex",
   },
   {
+    name: "cloud",
+    description:
+      "Shared Azure platform for my projects, as code: Container Apps, Key Vault, Cosmos DB, Azure OpenAI and SQL Server, managed with Terraform and deployed through CI.",
+    tags: ["Terraform", "Azure", "Infrastructure as Code"],
+    sourceHref: "https://github.com/grabreu/cloud",
+  },
+  {
+    name: "workflows",
+    description:
+      "Reusable GitHub Actions workflows for my projects: .NET build and test, container image push, Azure Container Apps deploy and Terraform checks.",
+    tags: ["GitHub Actions", "CI/CD", "Reusable Workflows"],
+    sourceHref: "https://github.com/grabreu/workflows",
+  },
+  {
     name: "slug-pages",
     description:
       "Anonymous, no-login scratchpad. Visit any URL and start typing. Autosaves as you type, with optional Markdown support.",
@@ -180,6 +194,20 @@ const projectsPt: Project[] = [
     sourceHref: "https://github.com/grabreu/gamedex",
   },
   {
+    name: "cloud",
+    description:
+      "Plataforma Azure compartilhada dos meus projetos, como código: Container Apps, Key Vault, Cosmos DB, Azure OpenAI e SQL Server, gerenciada com Terraform e publicada por CI.",
+    tags: ["Terraform", "Azure", "Infrastructure as Code"],
+    sourceHref: "https://github.com/grabreu/cloud",
+  },
+  {
+    name: "workflows",
+    description:
+      "Workflows reutilizáveis do GitHub Actions dos meus projetos: build e testes .NET, push de imagem de container, deploy no Azure Container Apps e validação de Terraform.",
+    tags: ["GitHub Actions", "CI/CD", "Reusable Workflows"],
+    sourceHref: "https://github.com/grabreu/workflows",
+  },
+  {
     name: "slug-pages",
     description:
       "Bloco de notas anônimo, sem login. Acesse qualquer URL e comece a digitar. Salva automaticamente enquanto você digita, com suporte opcional a Markdown.",
@@ -228,7 +256,7 @@ export const content: Record<"en" | "pt", SiteContent> = {
       "Software Developer with 6+ years of experience building full-stack applications with .NET and React, primarily in logistics and cloud environments.",
       "I like owning the whole path of a feature: the design discussion, the code, the tests, the pipeline, and what happens after it ships. I've spent a fair share of time in production incidents, reading logs and metrics until the root cause shows up, and that shapes how I write code in the first place.",
       "Lately I've been building independent projects exploring different stacks and architectures. You'll find them below.",
-      "Main stack: .NET, Python, React, SQL Server, PostgreSQL, Azure, and Cloudflare.",
+      "Main stack: .NET, Python, React, SQL Server, PostgreSQL, Azure, Terraform, and Cloudflare.",
       "Currently open to remote Software Developer and Full-Stack opportunities, including international teams.",
     ],
     experienceHeading: "Experience",
@@ -260,7 +288,7 @@ export const content: Record<"en" | "pt", SiteContent> = {
       "Desenvolvedor de Software com mais de 6 anos de experiência construindo aplicações full-stack com .NET e React, principalmente em ambientes de logística e cloud.",
       "Gosto de acompanhar o caminho inteiro de uma feature: a discussão de design, o código, os testes, o pipeline, e o que acontece depois que ela vai pro ar. Passei boa parte do tempo em incidentes de produção, lendo logs e métricas até achar a causa raiz, e isso molda como eu escrevo código desde o início.",
       "Ultimamente venho construindo projetos independentes explorando diferentes stacks e arquiteturas. Você encontra abaixo.",
-      "Stack principal: .NET, Python, React, SQL Server, PostgreSQL, Azure e Cloudflare.",
+      "Stack principal: .NET, Python, React, SQL Server, PostgreSQL, Azure, Terraform e Cloudflare.",
       "Atualmente aberto a oportunidades remotas de Desenvolvedor de Software e Full-Stack, incluindo times internacionais.",
     ],
     experienceHeading: "Experiência",
