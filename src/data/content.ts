@@ -112,6 +112,13 @@ const projects: Project[] = [
     sourceHref: "https://github.com/grabreu/gamedex",
   },
   {
+    name: "med-slot",
+    description:
+      "Telegram alerts for open appointment slots in the Blumenau public health system (SUS). A scheduled .NET job on Azure Container Apps that announces each opening only once.",
+    tags: [".NET", "Azure Container Apps Job", "Table Storage", "Telegram"],
+    sourceHref: "https://github.com/grabreu/med-slot",
+  },
+  {
     name: "cloud",
     description:
       "Shared Azure platform for my projects, as code: Container Apps, Key Vault, Cosmos DB, Azure OpenAI and SQL Server, managed with Terraform and deployed through CI.",
@@ -192,6 +199,13 @@ const projectsPt: Project[] = [
     tags: [".NET", "Azure Cosmos DB", "Azure OpenAI", "Vector Search"],
     demoHref: "https://api.gamedex.grabreu.dev",
     sourceHref: "https://github.com/grabreu/gamedex",
+  },
+  {
+    name: "med-slot",
+    description:
+      "Alertas no Telegram para vagas de consulta no SUS de Blumenau. Um job .NET agendado no Azure Container Apps que avisa cada vaga uma única vez.",
+    tags: [".NET", "Azure Container Apps Job", "Table Storage", "Telegram"],
+    sourceHref: "https://github.com/grabreu/med-slot",
   },
   {
     name: "cloud",
