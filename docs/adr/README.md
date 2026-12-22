@@ -3,6 +3,6 @@
 Copy [`0000-template.md`](0000-template.md) to `NNNN-short-title.md` with the next number.
 Accepted ADRs are not edited; supersede them with a new one.
 
-| ADR | Title | Status |
-| --- | --- | --- |
+| ADR                                        | Title                      | Status   |
+| ------------------------------------------ | -------------------------- | -------- |
 | [0001](0001-host-on-cloudflare-workers.md) | Host on Cloudflare Workers | accepted |
