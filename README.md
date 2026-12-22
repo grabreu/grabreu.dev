@@ -1,6 +1,6 @@
 # grabreu.dev
 
-[![pipeline](https://github.com/grabreu/grabreu.dev/actions/workflows/pipeline.yml/badge.svg?branch=main)](https://github.com/grabreu/grabreu.dev/actions/workflows/pipeline.yml)
+[![Pipeline](https://github.com/grabreu/grabreu.dev/actions/workflows/pipeline.yml/badge.svg?branch=main)](https://github.com/grabreu/grabreu.dev/actions/workflows/pipeline.yml)
 [![License](https://img.shields.io/github/license/grabreu/grabreu.dev)](LICENSE)
 
 My personal site: links out to what I've built and how to reach me.
@@ -26,7 +26,7 @@ flowchart LR
 
 Requires Node.js 22.12+ and [pnpm](https://pnpm.io).
 
-```bash
+```powershell
 pnpm install
 pnpm dev
 ```
@@ -35,10 +35,14 @@ Local site: <http://localhost:4321>.
 
 ## Commands
 
-```bash
+```powershell
 # checks
 pnpm check
 pnpm build
+
+# update packages without major bumps
+pnpm outdated
+pnpm update
 ```
 
 ## Deploy
