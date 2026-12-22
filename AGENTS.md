@@ -10,7 +10,7 @@ Personal portfolio site: the front door recruiters land on, linking out to publi
 | Path             | What                                 | Stack                              |
 | ---------------- | ------------------------------------ | ---------------------------------- |
 | `src`            | Pages, components and content        | Astro, Tailwind CSS                |
-| `public`         | Favicons, Open Graph images, résumés | Static assets                      |
+| `public`         | Favicons, Open Graph images, rÃ©sumÃ©s | Static assets                      |
 | `wrangler.jsonc` | Worker config                        | Cloudflare Workers (static assets) |
 | `docs/adr`       | Decision records                     | Markdown                           |
 
